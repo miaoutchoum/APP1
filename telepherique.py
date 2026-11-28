@@ -25,8 +25,8 @@ b = (L**2 - f**2)**0.5 / 2         # semi-minor axis [-]
 
 # Other
 g = 9.81                           # gravity [m/s²]
-m = 0.4                            # mass of the cable car [kg]
-f_d = 0.1                          # friction coefficient [kg/s]
+m = 2.5                            # mass of the cable car [kg]
+f_d = 0.3                          # friction coefficient [kg/s]
 
 # Simulation
 step = 0.001                       # time step dt [s]
@@ -35,7 +35,7 @@ x_0 = 0.0                          # initial horizontal position [m]
 du_0 = 0.0                         # initial speed [m/s]
 
 # Tracker file
-DATA_FILENAME = "data/tracker_data_3.txt"
+DATA_FILENAME = "data/tracker_data_2.txt"
 
 ###  Physics code  ###
 def trajectory_equation(interval: np.ndarray) -> np.ndarray:
@@ -102,7 +102,7 @@ def velocity_equation(u: np.ndarray, du: np.ndarray) -> np.ndarray:
 def change_of_reference(u: np.ndarray, v: np.ndarray) -> tuple[np.ndarray, np.ndarray]:
     """
     :param u, v : coordinates in the ellipse frame [m]
-    :return x, y : coordinates in the real frame (origin at the foot of P1) [m]
+    :return x, y : coordinates in the real frame [m]
     """
 
     x = d / 2 + u * math.cos(alpha) - v * math.sin(alpha)
