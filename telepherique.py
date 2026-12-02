@@ -35,7 +35,7 @@ x_0 = 0.0                          # initial horizontal position [m]
 du_0 = 0.0                         # initial speed [m/s]
 
 # Tracker file
-DATA_FILENAME = "data/tracker_data_2.txt"
+DATA_FILENAME = "data/tracker_data_1.txt"
 
 ###  Physics code  ###
 def trajectory_equation(interval: np.ndarray) -> np.ndarray:
