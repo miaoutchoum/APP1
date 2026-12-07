@@ -31,8 +31,8 @@ f_d = 0.3                          # friction coefficient [kg/s]
 # Simulation
 step = 0.001                       # time step dt [s]
 end = 20.0                         # duration [s]
-x_0 = 0.0                          # initial horizontal position [m]
 du_0 = 0.0                         # initial speed [m/s]
+x_0 = 0.0                          # initial horizontal position [m]
 
 # Tracker file
 DATA_FILENAME = "data/tracker_data_1.txt"
